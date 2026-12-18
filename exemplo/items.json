@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Solar roof",
+      "demand": 3.2,
+      "capacity": 5.0,
+      "urgency": 3
+    },
+    {
+      "name": "Battery bank",
+      "demand": 7.4,
+      "capacity": 10.0,
+      "urgency": 4
+    },
+    {
+      "name": "Heat pump",
+      "demand": 2.7,
+      "capacity": 3.0,
+      "urgency": 5
+    },
+    {
+      "name": "EV charger",
+      "demand": 6.8,
+      "capacity": 7.4,
+      "urgency": 4
+    },
+    {
+      "name": "Washer + dryer",
+      "demand": 1.9,
+      "capacity": 3.5,
+      "urgency": 2
+    },
+    {
+      "name": "Kitchen circuit",
+      "demand": 2.4,
+      "capacity": 4.0,
+      "urgency": 3
+    }
+  ]
+}
